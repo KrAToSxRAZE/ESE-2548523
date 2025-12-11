@@ -1,0 +1,8 @@
+# Dependency directories
+/node_modules
+
+# Environment variables file
+.env
+
+# Common build/log files
+npm-debug.log*

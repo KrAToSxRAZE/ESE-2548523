@@ -1,0 +1,10 @@
+# Dependency folders
+node_modules/
+
+# Build artifacts
+**/build/
+**/dist/
+
+# Configuration files
+.env
+.DS_Store
